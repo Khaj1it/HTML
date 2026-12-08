@@ -35,6 +35,7 @@ body {
 }
 
 .active {
+    border-radius: 0 15px;
     background: #1766a0;
     color: white;
 }
@@ -86,6 +87,10 @@ body {
     text-align: right;
 }
 
+.wide, .city, .wide img, .city img {
+    border-radius: 30px;
+}
+
 .wide {
     width: 50%;
     padding: 20px 12px;
@@ -107,13 +112,15 @@ body {
 .summary { width: 56%; }
 .summary p { margin: 2px auto 8px; }
 .moscow { margin-left: 25%; }
+.moscow .end { margin-right: 12px; }
 
 .city {
     width: 24%;
     background: #b7dbf6;
 }
 
-.middle { margin: 0 14%; }
+.middle { margin: 0 14%;}
+.middle .end { margin-top: 12px; }
 
 .city img {
     display: block;
@@ -130,6 +137,7 @@ body {
     display: inline-block;
     padding: 1px 6px;
     border: 1px solid #175783;
+    border-radius: 5px;
     background: #2196ec;
     color: white;
     font-size: 14px;

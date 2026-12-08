@@ -1,100 +1,100 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Столицы мира</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="logo">
-    <a href="main.html">Столицы мира</a>
-</header>
-
-<nav class="menu">
-    <a href="main.html">Главная</a>
-    <a href="description.html">Москва</a>
-    <a href="data.html">Список столиц</a>
-    <a href="#cities">Города мира</a>
-</nav>
-
-<main>
-    <section class="gallery">
-        <div class="gallery-col-left">
-            <div class="photo photo-one"></div>
-            <div class="photo photo-two"></div>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Столицы мира</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="header">
+            <a href="main.html">Столицы мира</a>
         </div>
 
-        <div class="gallery-col-right">
-            <div class="photo photo-three"></div>
-            <div class="gallery-bottom-row">
-                <div class="photo photo-four"></div>
-                <div class="photo photo-five"></div>
+        <div class="menu">
+            <a href="main.html" class="active" aria-current="page">Главная</a>
+            <a href="description.html">Москва</a>
+            <a href="data.html">Список столиц</a>
+            <a href="#cities">Города мира</a>
+        </div>
+
+            <div class="gallery">
+                <div class="left">
+                    <img src="images/Moscowmini.jpg" alt="Москва">
+                    <img src="images/Beijingmini.jpg" alt="Пекин">
+                </div><div class="right">
+                    <img class="banner" src="images/Tokyomini.jpg" alt="Токио">
+                    <div class="pair">
+                        <img src="images/Parismini.jpg" alt="Париж"><img src="images/Berlinmini.jpg" alt="Берлин">
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
 
-    <section class="article">
-        <div class="text">
-            <h2>Столицы мира</h2>
-            <p>
-                Столицы являются политическими, экономическими
-                и культурными центрами своих стран. Каждая из них
-                отличается историей, архитектурой и достопримечательностями.
-            </p>
-            <a href="data.html">Список столиц »</a>
-        </div>
-        <div class="picture"></div>
-    </section>
+            <div class="row">
+                <div class="note">
+                    <h2>Столицы мира</h2>
+                    <p>
+                        Столицы являются политическими, экономическими
+                        и культурными центрами своих стран. Каждая из них
+                        отличается историей, архитектурой и достопримечательностями.
+                    </p>
+                    <a href="data.html">Подробнее »</a>
+                </div><div class="wide">
+                    <img src="images/Berlin.jpg" alt="Берлин"><h2>Берлин</h2><div class="summary">
+                        <p>Столица Германии, известная Бранденбургскими воротами, Рейхстагом и Музейным островом.</p>
+                        <a href="description.html">Подробнее »</a>
+                    </div>
+                </div>
+            </div>
 
-    <section class="cities" id="cities">
-        <div class="city">
-            <div class="city-picture"></div>
-            <h2>Пекин</h2>
-            <p>
-                Столица Китая с богатой историей. Город известен
-                Запретным городом и Храмом Неба.
-            </p>
-            <a href="description.html">Подробнее »</a>
-        </div>
+            <div class="row" id="cities">
+                <div class="city">
+                    <img src="images/Beijing.jpg" alt="Пекин">
+                    <h2>Пекин</h2>
+                    <p>
+                        Столица Китая с богатой историей. Город известен
+                        Запретным городом и Храмом Неба.
+                    </p>
+                    <a href="description.html">Подробнее »</a>
+                </div><div class="city middle">
+                    <h2>Токио</h2>
+                    <p>
+                        Столица Японии, где современные небоскрёбы
+                        соседствуют с традиционными храмами и садами.
+                    </p>
+                    <img src="images/Tokyo.png" alt="Токио">
+                    <div class="end"><a href="description.html">Подробнее »</a></div>
+                </div><div class="city">
+                    <img src="images/paris.jpg" alt="Париж">
+                    <h2>Париж</h2>
+                    <p>
+                        Столица Франции, известная Эйфелевой башней,
+                        музеями и исторической архитектурой.
+                    </p>
+                    <a href="description.html">Подробнее »</a>
+                </div>
+            </div>
 
-        <div class="city">
-            <div class="city-picture"></div>
-            <h2>Токио</h2>
-            <p>
-                Столица Японии, где современные небоскрёбы
-                соседствуют с традиционными храмами и садами.
-            </p>
-            <a href="description.html">Подробнее »</a>
-        </div>
+            <div class="row">
+                <div class="wide moscow">
+                    <h2>Москва</h2><div class="summary">
+                        <p>
+                            Москва — столица России и крупнейший город страны.
+                            Среди известных символов города — Кремль, Красная площадь.
+                        </p>
+                        <div class="end"><a href="description.html">Подробнее »</a></div>
+                    </div><img src="images/orig%20MSK.jpg" alt="Москва">
+                </div><div class="note">
+                    <h2>Лондон</h2>
+                    <p>
+                        Столица Великобритании, известная Тауэром, Биг-Беном и богатым культурным наследием.
+                    </p>
+                    <a href="description.html">Подробнее »</a>
+                </div>
+            </div>
 
-        <div class="city">
-            <div class="city-picture"></div>
-            <h2>Париж</h2>
-            <p>
-                Столица Франции, известная Эйфелевой башней,
-                музеями и исторической архитектурой.
-            </p>
-            <a href="description.html">Подробнее »</a>
+        <div class="footer">
+            2026 · Б9124-09.03.04 · Васильев Ю. В.
         </div>
-    </section>
-
-    <section class="article reverse">
-        <div class="picture"></div>
-        <div class="text">
-            <h2>Москва</h2>
-            <p>
-                Москва — столица России и крупнейший город страны.
-                Среди известных символов города — Кремль,
-                Красная площадь и собор Василия Блаженного.
-            </p>
-            <a href="description.html">Подробнее »</a>
-        </div>
-    </section>
-</main>
-
-<footer>
-    2026 · Б9124-09.03.04 · Васильев Ю. А.
-</footer>
-</body>
+    </body>
 </html>

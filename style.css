@@ -1,146 +1,236 @@
 body {
-    margin: 5px;
-    color: #111;
-    background: #fdfdfd;
+    margin: 6px;
+    color: #171717;
+    background: white;
 }
 
-.header, .footer {
-    padding: 18px 6%;
+header, footer {
+    padding: 12px 16px;
     background: #8b263e;
     color: white;
 }
 
-.header a {
-    font-size: 28px;
-    color: white;
-    text-decoration: none;
+header, nav {
+    display: flex;
+    align-items: center;
 }
 
-.footer {
-    margin-top: 20px;
-    text-align: center;
-    font-size: 14px;
+header { 
+    justify-content: space-between; 
+}
+header h1 { 
+    margin: 0; 
+    font-size: 18px; 
+}
+.logo { 
+    color: white; 
+}
+.logo, nav a, .button { 
+    text-decoration: none; 
 }
 
-.menu {
+nav {
+    justify-content: center;
     margin: 5px auto 15px;
+}
+
+nav a {
+    padding: 14px 18px;
+    color: inherit;
     text-align: center;
 }
 
-.menu a {
-    display: inline-block;
-    padding: 15px 17px;
-    color: #111;
-    text-decoration: none;
-}
-
-.active {
-    border-radius: 0 15px;
-    background: #1766a0;
+nav .active {
+    border-radius: 0 16px;
+    background: #8b263e;
     color: white;
 }
 
-/* Галерея */
-.gallery {
+main { 
     width: 90%;
+    margin: auto;
+}
+img { 
+    display: block; 
+    width: 100%; 
+    object-fit: cover; 
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 80px);
+    grid-template-areas: "moscow beijing beijing" "moscow tokyo tokyo" "moscow paris berlin";
+}
+
+.gallery img { 
+    height: 100%; 
+}
+.gallery img:nth-child(1) { 
+    grid-area: moscow; 
+}
+.gallery img:nth-child(2) { 
+    grid-area: beijing; 
+}
+.gallery img:nth-child(3) { 
+    grid-area: tokyo; 
+}
+.gallery img:nth-child(4) { 
+    grid-area: paris; 
+}
+.gallery img:nth-child(5) { 
+    grid-area: berlin;
+}
+
+.cities {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(104px, 1fr));
+    overflow-x: auto;
+    margin: 12px auto;
+    text-align: center;
+}
+
+.cities article {
+    grid-row: span 3;
+    display: grid;
+    grid-template-rows: subgrid;
+}
+
+.cities img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: auto;
+}
+
+h2 { 
+    font-size: 20px; 
+}
+.cities h2 { 
+    margin: 3px 0; 
+    font-size: 17px; 
+}
+.cities p { 
+    margin: 0; 
+}
+.cities a { 
+    color: #794223; 
+}
+.cities article:target h2 {
+    color: #8b263e; 
+    text-decoration: underline; }
+
+.story, .columns {
+    display: grid;
+    align-items: start;
+    gap: 20px;
+}
+
+.story {
+    grid-template-columns: 3fr 1fr;
+    padding: 10px;
     margin: 10px auto;
-}
-
-.left, .right, .pair img, .note, .wide, .city,
-.wide h2, .wide img, .summary {
-    display: inline-block;
-    vertical-align: top;
-}
-
-.left { width: 33.33%; }
-.right { width: 66.67%; }
-
-.left img, .banner {
-    display: block;
-    width: 100%;
-}
-
-.left img { height: 120px; }
-.banner { height: 180px; }
-
-.pair img {
-    width: 50%;
-    height: 60px;
-}
-
-/* Ряды с описаниями городов */
-.row {
-    width: 80%;
-    margin: 6px auto;
-}
-
-.note, .wide, .city {
-    box-sizing: border-box;
-    padding: 12px;
-}
-
-.note { width: 25%; }
-
-.note a {
-    display: block;
-    color: #111;
     text-align: right;
 }
 
-.wide, .city, .wide img, .city img {
-    border-radius: 30px;
+.story img { 
+    height: 135px; 
+}
+.story h2 { 
+    margin: 8px 0;
+}
+p { 
+    line-height: 1.4;
 }
 
-.wide {
-    width: 50%;
-    padding: 20px 12px;
-    background: #f5b7cc;
+.feature { 
+    padding: 10px; 
+    border: 1px solid #888; 
+}
+.feature h2 { 
+    text-align: center; 
+}
+.columns { 
+    grid-template-columns: 1fr 2fr 1fr; 
+}
+.columns p { 
+    margin-top: 0; 
+}
+.columns img { 
+    height: 185px; 
 }
 
-.wide img {
-    width: 28%;
-    height: 112px;
+.europe { 
+    grid-template-columns: 1fr 3fr; 
+    text-align: left; 
 }
-
-.wide h2 {
-    width: 16%;
-    margin: 2px auto;
-    font-size: 16px;
-    text-align: center;
-}
-
-.summary { width: 56%; }
-.summary p { margin: 2px auto 8px; }
-.moscow { margin-left: 25%; }
-.moscow .end { margin-right: 12px; }
-
-.city {
-    width: 24%;
-    background: #b7dbf6;
-}
-
-.middle { margin: 0 14%;}
-.middle .end { margin-top: 12px; }
-
-.city img {
-    display: block;
-    width: 100%;
-    height: 90px;
-}
-
-.city h2, .note h2 { font-size: 19px; }
-.city h2 { text-align: center; }
-.row p { line-height: 20px; }
-.end { text-align: right; }
-
-.city a, .wide a {
+.button {
     display: inline-block;
-    padding: 1px 6px;
-    border: 1px solid #175783;
+    padding: 3px 8px;
+    border: 1px solid #185181;
     border-radius: 5px;
-    background: #2196ec;
+    background: #1766a0;
     color: white;
-    font-size: 14px;
-    font-family: Arial, sans-serif;
-    text-decoration: none;
+    font: 14px Arial, sans-serif;
+}
+
+footer { 
+    margin-top: 16px; 
+    text-align: center; 
+}
+
+.search {
+    display: flex;
+    gap: 6px;
+}
+
+.search input, .search button {
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: white;
+    font: 16px Arial, sans-serif;
+}
+
+.search input { 
+    width: 175px; 
+}
+.search button { 
+    color: #8b263e; 
+}
+
+@media (max-width: 900px) {
+    header { 
+        flex-direction: column;
+        gap: 10px; 
+    }
+    nav { 
+        display: grid; 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    main { 
+        width: 96%; 
+    }
+    .gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, auto);
+        grid-template-areas: "moscow" "beijing" "tokyo" "paris" "berlin";
+    }
+
+    .story, .columns { 
+        grid-template-columns: 1fr; 
+        gap: 16px
+    }
+    
+    .story img, .columns img{
+        height: auto;
+    }
+    
+    .sities article {
+        grid-template-columns: repeat(2, minmax(104px, 1fr));
+        grid-template-rows: repeat(3, auto);
+    }
+ 
+    
+    .story { text-align: left; }
 }
